@@ -7,11 +7,64 @@
 </head>
 <body>
     <h1>Formulários em HTML</h1>
-    <form method="post">
+
+    <form method="post" action="servidor.php">
+        <fieldset>
+            <legend>Login</legend>
         <label for="nome">Nome</label> <br>
-        <input type="text" name="nome" id="nome"  placeholder="Digite o seu nome" required> <br>
-        <label for="Senha">Senha</label><br>
+        <input type="text" name="nome" id="nome"  placeholder="Digite o seu nome" required minlength="5" maxlength="31"> 
+        <br>
+        <label for="senha">Senha</label><br>
         <input type="password" name="senha" id="senha" placeholder="Infome a sua senha">
+
+        </fieldset><br>
+        <label for="tel">Telefone</label><br>
+        <input type="tel" name="tel" id="tel" placeholder="Informe seu telefone"><br>
+        <label for="idade">Idade</label><br>
+        <input type="number" name="idade" id="idade" placeholder="Informe sua idade" min="12" max="21">
+        <br><br>
+
+        <select name="category"id="input-category">
+            <option value="">Selecione...</option>
+            <option value="eletronicos" >Eletrônicos</option>
+            <option value="moda" >Moda</option>
+            <option value="culinaria">Culinária</option>
+        </select> <br> <br>
+
+        <fieldset>
+        <input type="radio"name="client-type"id="radio-pf"value="pf">
+        <label for="radio-pf">Pessoa Física</label>
+        <br>
+        <input type="radio"name="client-type"id="radio-pj"value="pj">
+        <label for="radio-pj">Pessoa Jurídica</label>
+        </fieldset>
+
+        <fieldset>
+            <input type="radio"name="client-type-u"id="radio-ps"value="ps">
+            <label for="radio-ps">Pessoa Universidade Privada</label>
+            <br>
+            <input type="radio"name="client-type-u"id="radio-pu"value="pu">
+            <label for="radio-pu">Pessoa Universidade Publica</label>
+        </fieldset> <br>
+
+        <input type="checkbox"name="preferences"id="check-offers"value="offers" checked>
+        <label for="check-offers">Receber ofertas</label><br>
+        <input type="checkbox"name="preferences"id="check-news"value="news">
+        <label for="check-news">Newsletter</label><br>
+        <input type="checkbox"name="preferences"id="check-sup"value="sup">
+        <label for="check-sup">Suporte</label>
+
+        <h2>Botão comum</h2>
+        <p>botão apenas para ação interna, não encerra o formulário</p>
+        <input type="button" value="Mostrar mensagem" onclick="alert('Que seu dia seja próspero e prazeroso!')">
+        <h2>Botão submit</h2>
+        <p>Botão padrão de enviar que o formulário possui ao final</p>
+        <p>Ao clicar, o navegador:</p>
+        <p>- Verifica se o formulário é válido</p>
+        <p>- Se houver erro, exibe mensagem de validação</p>
+        <p>- Se estiver tudo correto, envia os dados</p>
+        <p>- Encerra o formulário</p>
+        <input type="submit" value="Enviar">
     </form>
 </body>
 </html>
