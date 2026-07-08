@@ -70,7 +70,7 @@
             <h2>Cadastro / Contato </h2>
             <form method="post" action="servidor.php">
         <fieldset>
-            <legend>Login</legend>
+            <legend>Cadastro</legend>
         <label for="nome">Nome</label> <br>
         <input type="text" name="nome" id="nome"  placeholder="Digite o seu nome" required minlength="3"> 
         <br>
@@ -86,28 +86,37 @@
         </select> <br> <br>
 
         <fieldset>
+            <legend>Documento</legend>
         <input type="radio"name="client-type"id="radio-pf"value="pf">
         <label for="radio-pf">Pessoa Física</label>
         <br>
         <input type="radio"name="client-type"id="radio-pj"value="pj">
         <label for="radio-pj">Pessoa Jurídica</label>
-        </fieldset>
+        </fieldset><br>
 
-        <fieldset>
-            <input type="radio"name="client-type-u"id="radio-ps"value="ps">
-            <label for="radio-ps">Pessoa Universidade Privada</label>
-            <br>
-            <input type="radio"name="client-type-u"id="radio-pu"value="pu">
-            <label for="radio-pu">Pessoa Universidade Publica</label>
-        </fieldset> <br>
+        <label for="email">Email</label> <br>
+        <input type="email" name="email" id="email"  placeholder="Digite o seu email" required minlength="3"> 
+        <br><br>
+
+        <label for="idade">Idade</label><br>
+        <input type="number" name="idade" id="idade" placeholder="Informe sua idade" min="18" max="120">
+        <br><br>
 
         <input type="checkbox"name="preferences"id="check-offers"value="offers" checked>
         <label for="check-offers">Receber ofertas</label><br>
         <input type="checkbox"name="preferences"id="check-news"value="news">
         <label for="check-news">Newsletter</label><br>
         <input type="checkbox"name="preferences"id="check-sup"value="sup">
-        <label for="check-sup">Suporte</label>
-        </section> 
+        <label for="check-sup">Suporte</label><br><br>
+
+       <label for="comentario">Texto livre:</label><br>
+       <textarea id="comentario" name="comentario" rows="4" cols="30" placeholder="Escreva aqui sua mensagem"></textarea>
+        <br><br>
+        <input type="submit" value="Enviar">
+
+        </section>
+
+
 
     </main>
     <footer class="footer">
