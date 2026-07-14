@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(183, 203, 204);
+}
+
+
+#geral{
+    width: 900px;
+    margin: 30px auto;
+    background-color: rgb(54, 103, 133);
+}
+
+#bloco1, #bloco2{
+    border: 3px solid black;
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: white;
+}
+
+img{
+    width: 150px;
+    border: 3px solid red;
+}

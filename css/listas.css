@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav ul li{
+    /* display: block; */  /*ocupa toda a largura disponível e quebra linhas antes e depois*/
+    /* display: inline; */ /*ocupa só o espaço do objeto, não permite mudar largura e altura*/
+    display: inline-block; /*ocupa o espaço do objeto mas permite mudar largura e altura*/
+    /* display: none; */  /*apaga tudo*/
+
+    margin-right: 16px;
+}
