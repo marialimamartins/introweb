@@ -1,6 +1,6 @@
 /* Reset*/
 * {
-margin: 0;
+margin: 0; 
 padding: 0;
 box-sizing: border-box;
 }
@@ -9,15 +9,42 @@ box-sizing: border-box;
 body {
 font-family: Arial, sans-serif;
 background-color: #f4f4f4;
-color: #333;
 }
 
 /* Cabeçalho */
 .header {
 background-color: #1e90ff;
 color: white;
-padding: 20px;
-text-align: center;
+padding: 15px;
+position: fixed;
+width: 100%;
+top: 0;
+z-index: 1000;
+}
+
+.nav-menu ul {
+display: flex;
+justify-content: center;
+list-style: none;
+margin-top: 10px;
+}
+
+.nav-menu li {
+margin: 0 15px;
+}
+
+.nav-menu a {
+color: white;
+text-decoration: none;
+}
+
+/* Hover no menu */
+.nav-menu a:hover {
+text-decoration: underline;
+}
+
+main {
+margin-top: 100px;
 }
 
 /* Banner */
@@ -30,17 +57,30 @@ border-radius: 8px;
 
 /* Seção de produtos */
 .products {
-margin: 20px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
 }
 
-/* Cards de produto */
+/* Produtos lado a lado (inline-block) */
 .product-card {
 background-color: white;
 border: 1px solid #ddd;
 padding: 15px;
-margin-bottom: 15px;
+
+width: 250px;
 border-radius: 5px;
+text-align: center;
 }
+
+/* Hover nos produtos */
+.product-card:hover {
+transform: scale(1.05);
+border-color: #1e90ff;
+}
+
+
 
 /* Títulos */
 h2 {
@@ -55,3 +95,4 @@ text-align: center;
 padding: 15px;
 margin-top: 20px;
 }
+

@@ -1,0 +1,53 @@
+/* ==========================================
+   ESTILOS VISUAIS (Não é necessário alterar)
+   ========================================== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #f7eff9;
+}
+
+.box {
+  width: 300px;
+  height: 80px;
+  background-color: #7f34db; /* Azul */
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 80px; /* Centraliza o número dentro da caixa */
+  border-radius: 8px;
+}
+
+.destaque {
+  background-color: #e7d33c; /* Vermelho */
+}
+
+/* ==========================================
+   ÁREA DE TRABALHO - ADICIONE O CSS AQUI
+   ========================================== */
+
+.container {
+  background-color: #efdbf8;
+  border: 3px dashed #9361aa;
+  padding: 10px;
+  height: 400px;
+
+  /* Adicione suas propriedades flex aqui */
+
+  display: flex;
+  gap: 16px;
+  justify-content: center;/*alinha caixas no centro no topo*/
+  /* justify-content: space-between; */ /*espaço entre elementos*/
+  /* justify-content: space-around; */ /*espaço entre elementos e entre o container*/
+  align-items: center;  /*alinha caixas centro do container*/
+  /* flex-direction: column; */ /*empilhamento em coluna*/
+  flex-wrap: wrap; /*quebra de linha, se alguem estiver no celular fica mais visível.(pra testar redimensiona o navegador pra ficar em uma aba menorzinha*/
+
+}
+
+.box.destaque {
+  /* Adicione o código da Etapa 5 aqui */
+  /* order: -1; /*valor negativo aumenta a prioridade, ou seja vem mais pra frente */
+  
+}

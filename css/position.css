@@ -10,8 +10,9 @@ body{
 
 
 #geral{
-    width: 900px;
-    margin: 30px auto;
+    width: 650px;
+    height: 2500px;
+    margin: 30px auto;  /* esse auto serve pra centralizar a caixa, além da margem de 30px*/
     background-color: rgb(54, 103, 133);
 }
 
@@ -25,4 +26,82 @@ body{
 img{
     width: 150px;
     border: 3px solid red;
+}
+
+/*Entendendo position*/
+
+/*bolsa*/
+/*position static*/
+#img1{
+    position: static;
+    top: 100px; /*não funciona com static*/
+    left: 100px; /*nao funciona com static*/
+}
+
+/*cadeira de praia*/
+/*position relative*/
+/*o espaço original ocupado continua ocupado mesmo depois de movimentado para outro lugar*/
+#img3{
+    position: relative;
+    /* top: 100px; */
+    bottom: 200px; /*pra funcionar tem que desativar o top*/
+    right: 100px;
+}
+
+
+/*position absolute*/
+/*elemento pai -> bloco1*/
+#bloco1{
+    position: relative;
+}
+
+/*elemento filho -> img2*/
+/*mouse*/
+
+/*se ele perde a referencia ele vai procurar algum objeto que tenha position que não seja static,
+se não tem, ele para no body que é o limitador do site, por isso se tiramos o position do bloco 1 ele sai de
+dentro do bloco e só usa de referencia o body*/
+
+/*o espaço original fica livre após a movimentação*/
+#img2{
+    position: absolute;
+    top: 50px;
+    left: 130px;
+}
+
+
+/*position fixed*/
+/*sapatenis*/
+#img4{
+    position: fixed;
+    top: 50px;
+    left: 50px;
+}
+
+/*
+------------------
+Z-INDEX
+------------------
+*/
+
+/*Vamos testar o z-index com os blocos 1 e 2*/
+
+#bloco1{
+    position: relative;
+
+}
+#bloco2{
+    position: relative;
+    top: -120px;
+    left: 120px;
+}
+
+/*agora sim vamos conhecer o z-index*/
+
+#bloco1{
+    z-index: 2; /*bloco 1fica na frente de bloco 2 por ter numero maior*/
+}
+
+#bloco2{
+    z-index: 1;
 }
